@@ -7,22 +7,6 @@ The project consists of two applications:
 - **`server_dht22_2.py`** – reads data from the DHT22 sensor and publishes measurements to an MQTT broker.
 - **`client_dht22_2.py`** – subscribes to the MQTT topic and displays received temperature and humidity values.
 
-## System Architecture
-
-DHT22 Sensor
-|
-|
-Raspberry Pi
-|
-| MQTT Publish
-↓
-MQTT Broker
-|
-| MQTT Subscribe
-↓
-Client
-
-
 ## Technologies Used
 
 - Python 3
