@@ -114,11 +114,6 @@ Error: Read error
 
 The server automatically retries sensor readings several times before reporting an error.
 
-Project Structure
-.
-├── server.py      # DHT22 sensor reader and MQTT publisher
-├── client.py      # MQTT subscriber and data display
-└── README.md
 Communication Flow
 The server connects to the MQTT broker.
 The DHT22 sensor sends 40 bits of data:
