@@ -4,8 +4,8 @@ A simple IoT project that reads temperature and humidity data from a **DHT22 sen
 
 The project consists of two applications:
 
-- **`server.py`** – reads data from the DHT22 sensor and publishes measurements to an MQTT broker.
-- **`client.py`** – subscribes to the MQTT topic and displays received temperature and humidity values.
+- **`server_dht22_2.py`** – reads data from the DHT22 sensor and publishes measurements to an MQTT broker.
+- **`client_dht22_2.py`** – subscribes to the MQTT topic and displays received temperature and humidity values.
 
 ## System Architecture
 
